@@ -1,24 +1,31 @@
 title: Ultimate repo for embedded devices
-author: Entware team
-email: mail@entware.net
-description: >- # this means to ignore newlines until "minima:"
+author:
+  name: Entware team
+  email: mail@entware.net
+
+description: >-
   A software repository for network attached storages, routers and other embedded devices
 
 minima:
+  nav_pages:
+    - about.md
+    - mirrors.md
+    - archive.md
   social_links:
-    - { platform: github,         user_url: "https://github.com/Entware/Entware" }
-    - { platform: telegram,       user_url: "https://t.me/entware" }
-
-header_pages:
- - about.md
- - mirrors.md
- - archive.md
+    - title: Entware on GitHub
+      icon: github
+      url: "https://github.com/Entware/Entware"
+    - title: Entware on Telegram
+      icon: telegram
+      url: "https://t.me/entware"
 
 markdown: kramdown
-remote_theme: jekyll/minima
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 plugins:
   - jekyll-feed
   - jekyll-paginate
+  - jekyll-remote-theme
+  - jekyll-seo-tag
 
 paginate: 6
 paginate_path: posts/page:num/
