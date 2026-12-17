@@ -7,7 +7,7 @@ title: About
 
 This is a software repository for network attached storages, routers and other embedded devices.
 
-[Browse](https://bin.entware.net/armv7sf-k3.2/Packages.html) through ~3000 packages for different platforms.
+[Browse](https://bin.entware.net/aarch64-k3.10/Packages.html) through 3000+ packages for different platforms.
 
 [See how](https://github.com/Entware/Entware/wiki) to use it.
 
